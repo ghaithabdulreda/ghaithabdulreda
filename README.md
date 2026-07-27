@@ -5,7 +5,7 @@ I have successfully identified and reported multiple security vulnerabilities in
 | Vulnerability | Type | Status | Reference | CVE |
 | :--- | :--- | :--- | :--- | :--- |
 | ZLIB Heap-based Buffer Overflow | Critical (9.3/10) | Accepted/Published | [CVE-2026-55971](https://www.cve.org/CVERecord?id=CVE-2026-55971) | CVE-2026-55971 |
-| Integer Overflow | High (8.7/10) | Accepted/Published | [CVE-2026-55970](https://www.cve.org/CVERecord?id=CVE-2026-55969) | CVE-2026-55969 |
+| Integer Overflow | High (8.7/10) | Accepted/Published | [CVE-2026-55969](https://www.cve.org/CVERecord?id=CVE-2026-55969) | CVE-2026-55969 |
 | Heap Out-of-Bounds Read | Medium (6.9/10) | Accepted/Published | [CVE-2026-55970](https://www.cve.org/CVERecord?id=CVE-2026-55970) | CVE-2026-55970 |
 
 #### TDengine
