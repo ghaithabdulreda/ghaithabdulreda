@@ -1,5 +1,12 @@
 ### 🛡️ Security Research & Contributions
-I have successfully identified and reported multiple security vulnerabilities in open-source projects, including [Apache Thrift](https://github.com/apache/thrift) and [TDengine](https://github.com/taosdata/TDengine).
+
+I have successfully identified and reported multiple security vulnerabilities in open-source projects, including [Apache Thrift](https://github.com/apache/thrift), [TDengine](https://github.com/taosdata/TDengine), and [FreeRTOS-Plus-TCP](https://github.com/FreeRTOS/FreeRTOS-Plus-TCP).
+
+#### FreeRTOS-Plus-TCP (Amazon Web Services)
+
+| Vulnerability | Type | Status | Reference | CVE |
+| :--- | :--- | :--- | :--- | :--- |
+| Use-After-Free (CWE-416) | High (8.1/10) / Critical (9.2/10) | Accepted/Published – Officially Acknowledged by AWS | [AWS Security Bulletin](https://aws.amazon.com/security/security-bulletins/2026-236-aws/) · [GitHub Advisory](https://github.com/FreeRTOS/FreeRTOS-Plus-TCP/security/advisories/GHSA-xqw2-gmf2-cjr5) | [CVE-2026-144287](https://www.cve.org/CVERecord?id=CVE-2026-144287) |
 
 #### Apache Thrift
 | Vulnerability | Type | Status | Reference | CVE |
