@@ -1,6 +1,6 @@
 ### 🛡️ Security Research & Contributions
 
-I have successfully identified and reported multiple security vulnerabilities in open-source projects, including [Apache Thrift](https://github.com/apache/thrift), [TDengine](https://github.com/taosdata/TDengine), and [FreeRTOS-Plus-TCP](https://github.com/FreeRTOS/FreeRTOS-Plus-TCP).
+I have successfully identified and reported multiple security vulnerabilities in open-source projects, including [Apache Thrift](https://github.com/apache/thrift), [TDengine](https://github.com/taosdata/TDengine), and [Amazon FreeRTOS-Plus-TCP](https://github.com/FreeRTOS/FreeRTOS-Plus-TCP).
 
 #### FreeRTOS-Plus-TCP (Amazon Web Services)
 
