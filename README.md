@@ -25,6 +25,8 @@ The Credit column links to the official page that names me as finder or reporter
 
 Amazon credits individual researchers in its security bulletins rather than in the CVE record.
 
+Short notes on each one are in [security-research](https://github.com/ghaithabdulreda/security-research).
+
 ## Open-source contributions
 
 - **google/libphonenumber**: [#4010](https://github.com/google/libphonenumber/pull/4010), merged. Caps `number_of_leading_zeros` in the Java and C++ implementations to prevent an out-of-memory denial of service from malicious protobuf input.
