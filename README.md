@@ -1,10 +1,18 @@
 # Ghaith Abdulreda
 
-**Vulnerability Researcher | C/C++ memory safety | Application Security**
+**Application Security | DevSecOps | Python/Django Developer | 7 published CVEs**
 
-I audit open-source C/C++ code for memory-safety bugs, confirm them with tools such as AddressSanitizer, and report them through coordinated disclosure. I also build software and infrastructure with Python/Django, Docker and Kubernetes.
+I work in IT as both a developer and a security tester. I test websites, mobile apps and APIs, build web applications with Python and Django, and run services with Docker, Kubernetes and Linux. I also look for bugs in open-source software, and seven of them have been published as CVEs.
 
 Babylon, Iraq | [LinkedIn](https://www.linkedin.com/in/ghaith-abdul-reda/)
+
+## What I do
+
+- **Web, mobile and API security:** I test login, access control and business logic, write clear reports, and retest the fixes with developers.
+- **Web development:** Python/Django APIs and management screens, PHP backends, and project work with ASP.NET Core and Next.js/React.
+- **DevSecOps and servers:** automated deployment and updates, health monitoring and service recovery on Linux, Docker and Kubernetes.
+- **Networks and VoIP:** security reviews of network devices, and FreePBX/SIP setup.
+- **Open-source security research:** the CVEs below.
 
 ## Published CVEs
 
@@ -37,6 +45,7 @@ Short notes on each one are in [security-research](https://github.com/ghaithabdu
 
 ## Tools
 
-- **Research:** GDB, pwndbg, Ghidra, AddressSanitizer, Burp Suite, Wireshark, Nmap
-- **Development:** Python, Django, C/C++ and x86 assembly (source and binary analysis), Java/Android
-- **Infrastructure:** Linux, Docker, Kubernetes, PostgreSQL
+- **Security testing:** Burp Suite, OWASP ZAP, Nmap, Wireshark, SQLMap
+- **Development:** Python, Django, PHP, REST APIs, Java/Android, Bash
+- **Infrastructure:** Linux, Docker, Kubernetes, PostgreSQL, MySQL, FreePBX
+- **Code and binary analysis:** Ghidra, GDB, pwndbg, AddressSanitizer, with C, C++ and x86 assembly
