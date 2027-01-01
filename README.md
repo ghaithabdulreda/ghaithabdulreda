@@ -23,6 +23,8 @@ The Credit column links to the official page that names me as finder or reporter
 > "We would like to thank Ghaith Abdulreda (ghaithabdulreda@) for collaborating on this issue through the coordinated vulnerability disclosure process."
 > [AWS Security Bulletin 2026-236](https://aws.amazon.com/security/security-bulletins/2026-236-aws/)
 
+Amazon credits individual researchers in its security bulletins rather than in the CVE record.
+
 ## Open-source contributions
 
 - **google/libphonenumber**: [#4010](https://github.com/google/libphonenumber/pull/4010), merged. Caps `number_of_leading_zeros` in the Java and C++ implementations to prevent an out-of-memory denial of service from malicious protobuf input.
