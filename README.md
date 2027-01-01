@@ -1,23 +1,38 @@
-### 🛡️ Security Research & Contributions
+# Ghaith Abdulreda
 
-I have successfully identified and reported multiple security vulnerabilities in open-source projects, including [Apache Thrift](https://github.com/apache/thrift), [TDengine](https://github.com/taosdata/TDengine), and [Amazon FreeRTOS-Plus-TCP](https://github.com/FreeRTOS/FreeRTOS-Plus-TCP).
+**Vulnerability Researcher | C/C++ memory safety | Application Security**
 
-#### FreeRTOS-Plus-TCP (Amazon Web Services)
+I audit open-source C/C++ code for memory-safety bugs, confirm them with tools such as AddressSanitizer, and report them through coordinated disclosure. I also build software and infrastructure with Python/Django, Docker and Kubernetes.
 
-| Vulnerability | Type | Status | Reference | CVE |
-| :--- | :--- | :--- | :--- | :--- |
-| Use-After-Free (CWE-416) | High (8.1/10) / Critical (9.2/10) | Accepted/Published – Officially Acknowledged by AWS | [AWS Security Bulletin](https://aws.amazon.com/security/security-bulletins/2026-236-aws/) · [GitHub Advisory](https://github.com/FreeRTOS/FreeRTOS-Plus-TCP/security/advisories/GHSA-xqw2-gmf2-cjr5) | [CVE-2026-144287](https://www.cve.org/CVERecord?id=CVE-2026-144287) |
+Babylon, Iraq | [LinkedIn](https://www.linkedin.com/in/ghaith-abdul-reda/)
 
-#### Apache Thrift
-| Vulnerability | Type | Status | Reference | CVE |
-| :--- | :--- | :--- | :--- | :--- |
-| ZLIB Heap-based Buffer Overflow | Critical (9.3/10) | Accepted/Published | [CVE-2026-55971](https://www.cve.org/CVERecord?id=CVE-2026-55971) | CVE-2026-55971 |
-| Integer Overflow | High (8.7/10) | Accepted/Published | [CVE-2026-55969](https://www.cve.org/CVERecord?id=CVE-2026-55969) | CVE-2026-55969 |
-| Heap Out-of-Bounds Read | Medium (6.9/10) | Accepted/Published | [CVE-2026-55970](https://www.cve.org/CVERecord?id=CVE-2026-55970) | CVE-2026-55970 |
+## Published CVEs
 
-#### TDengine
-| Vulnerability | Type | Status | Reference | CVE |
-| :--- | :--- | :--- | :--- | :--- |
-| Off-by-One Buffer Overflow | High (8.3/10) | Accepted/Published | [GHSA-4v5h-fxjw-vrmq](https://github.com/taosdata/TDengine/security/advisories/GHSA-4v5h-fxjw-vrmq) | CVE-2026-62349 |
-| Unauthenticated Remote DoS | High (7.5/10) | Accepted/Published | [GHSA-8pc4-p252-f5m7](https://github.com/taosdata/TDengine/security/advisories/GHSA-8pc4-p252-f5m7) | CVE-2026-62351 |
-| SQL Lexer OOB Read | Moderate (5.4/10) | Accepted/Published | [GHSA-5r9p-3j4f-gmgp](https://github.com/taosdata/TDengine/security/advisories/GHSA-5r9p-3j4f-gmgp) | CVE-2026-62353 |
+| CVE | Project | Bug | CVSS | Fixed in | Credit |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| [CVE-2026-55971](https://www.cve.org/CVERecord?id=CVE-2026-55971) | Apache Thrift (C++) | Heap buffer overflow (write) in `THeaderTransport::untransform()` | 9.3 Critical (v4.0) | 0.24.0 | [CVE record](https://www.cve.org/CVERecord?id=CVE-2026-55971) |
+| [CVE-2026-144287](https://www.cve.org/CVERecord?id=CVE-2026-144287) | FreeRTOS-Plus-TCP (AWS) | Use-after-free in the TCP listen handler | 8.1 High (v3.1), 9.2 Critical (v4.0) | V4.4.3 | [AWS bulletin](https://aws.amazon.com/security/security-bulletins/2026-236-aws/), [GitHub advisory](https://github.com/FreeRTOS/FreeRTOS-Plus-TCP/security/advisories/GHSA-xqw2-gmf2-cjr5) |
+| [CVE-2026-55969](https://www.cve.org/CVERecord?id=CVE-2026-55969) | Apache Thrift | Integer overflow in `TProtocol::checkReadBytesAvailable()`, six language bindings affected | 8.7 High (v4.0) | 0.24.0 | [CVE record](https://www.cve.org/CVERecord?id=CVE-2026-55969) (joint) |
+| [CVE-2026-62349](https://www.cve.org/CVERecord?id=CVE-2026-62349) | TDengine | Off-by-one stack buffer overflow in the SQL parser | 8.3 High (v3.1) | 3.4.1.14 | [GitHub advisory](https://github.com/taosdata/TDengine/security/advisories/GHSA-4v5h-fxjw-vrmq) |
+| [CVE-2026-62351](https://www.cve.org/CVERecord?id=CVE-2026-62351) | TDengine | Unauthenticated remote DoS, out-of-bounds read in `transDecompressMsg` | 7.5 High (v3.1) | 3.4.1.15 | [GitHub advisory](https://github.com/taosdata/TDengine/security/advisories/GHSA-8pc4-p252-f5m7) |
+| [CVE-2026-55970](https://www.cve.org/CVERecord?id=CVE-2026-55970) | Apache Thrift (C++) | Heap out-of-bounds read in `THeaderTransport::readHeaderFormat()` | 6.9 Medium (v4.0) | 0.24.0 | [CVE record](https://www.cve.org/CVERecord?id=CVE-2026-55970) |
+| [CVE-2026-62353](https://www.cve.org/CVERecord?id=CVE-2026-62353) | TDengine | Authenticated out-of-bounds read in the SQL lexer `tGetToken` | 5.4 Medium (v3.1) | 3.4.1.14 | [GitHub advisory](https://github.com/taosdata/TDengine/security/advisories/GHSA-5r9p-3j4f-gmgp) |
+
+The Credit column links to the official page that names me as finder or reporter.
+
+> "We would like to thank Ghaith Abdulreda (ghaithabdulreda@) for collaborating on this issue through the coordinated vulnerability disclosure process."
+> [AWS Security Bulletin 2026-236](https://aws.amazon.com/security/security-bulletins/2026-236-aws/)
+
+## Open-source contributions
+
+- **google/libphonenumber**: [#4010](https://github.com/google/libphonenumber/pull/4010), merged. Caps `number_of_leading_zeros` in the Java and C++ implementations to prevent an out-of-memory denial of service from malicious protobuf input.
+
+## Projects
+
+- [**Crypto-Mining-OS**](https://github.com/ghaithabdulreda/Crypto-Mining-OS): a small 32-bit x86 operating system written from scratch, with an assembly bootloader, a C++ kernel, SHA-256 and an interactive shell. Runs in QEMU.
+
+## Tools
+
+- **Research:** GDB, pwndbg, Ghidra, AddressSanitizer, Burp Suite, Wireshark, Nmap
+- **Development:** Python, Django, C/C++ and x86 assembly (source and binary analysis), Java/Android
+- **Infrastructure:** Linux, Docker, Kubernetes, PostgreSQL
